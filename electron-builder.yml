@@ -1,0 +1,14 @@
+appId: com.middleware-manager.app
+productName: 中间件管理器
+directories:
+  output: release
+win:
+  target:
+    - nsis
+  icon: public/icon.png
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+files:
+  - dist/**/*
+  - dist-electron/**/*
